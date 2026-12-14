@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_black">#050505</color>
+    <color name="yellow">#FFC83D</color>
+    <color name="gold">#FFB300</color>
+    <color name="orange">#FF8F00</color>
+    <color name="text_main">#FFF4D6</color>
+    <color name="text_muted">#9A8F70</color>
+    <color name="icon_bg">#050505</color>
+</resources>

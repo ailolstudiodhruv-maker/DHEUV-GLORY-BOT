@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050505"
+    android:fitsSystemWindows="true">
+
+    <com.dhruv.glorybot.AnimatedBgView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- HOME -->
+    <LinearLayout
+        android:id="@+id/panelHome"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <FrameLayout
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginBottom="22dp">
+
+            <ImageView
+                android:id="@+id/logoRing"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_ring" />
+
+            <ImageView
+                android:id="@+id/logoIcon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="12dp"
+                android:src="@drawable/ic_launcher_foreground" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-condensed"
+            android:letterSpacing="0.08"
+            android:text="DHRUV GLORY BOT"
+            android:textColor="#FFC83D"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:letterSpacing="0.35"
+            android:text="BR GLORY ENGINE"
+            android:textColor="#9A8F70"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_btn_primary"
+            android:letterSpacing="0.2"
+            android:stateListAnimator="@null"
+            android:text="START"
+            android:textColor="#050505"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnImport"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_btn_outline"
+            android:stateListAnimator="@null"
+            android:text="IMPORT JSON (accounts etc.)"
+            android:textColor="#FFC83D"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- STEP 1: BOTS -->
+    <LinearLayout
+        android:id="@+id/panelBots"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kitne bots chahiye?"
+            android:textColor="#FFF4D6"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgBots"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="8dp">
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rb1"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="1 Bot"
+                android:textColor="#FFF4D6"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rb4"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:checked="true"
+                android:text="4 Bots  (1 squad)"
+                android:textColor="#FFF4D6"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rb8"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="8 Bots  (2 squads)"
+                android:textColor="#FFF4D6"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rb16"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="16 Bots  (4 squads)"
+                android:textColor="#FFF4D6"
+                android:textSize="16sp" />
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rbExisting"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Existing accounts (accounts.json)"
+                android:textColor="#FFC83D"
+                android:textSize="16sp" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Server"
+            android:textColor="#FFF4D6"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgServer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rbBD"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:checked="true"
+                android:text="Bangladesh (BD)"
+                android:textColor="#FFF4D6" />
+
+            <RadioButton
+                android:buttonTint="#FFC83D"
+                android:id="@+id/rbIND"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="16dp"
+                android:text="India (IND)"
+                android:textColor="#FFF4D6" />
+        </RadioGroup>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnBotsBack"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="BACK"
+                android:textColor="#E8D9A8" />
+
+            <Button
+                android:id="@+id/btnContinue"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="2"
+                android:background="@drawable/bg_btn_primary"
+                android:stateListAnimator="@null"
+                android:text="CONTINUE"
+                android:textColor="#050505"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- STEP 2: GUILD ID -->
+    <LinearLayout
+        android:id="@+id/panelGuild"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guild ID"
+            android:textColor="#FFF4D6"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Sirf numbers. Khali chhodo to skip hoga."
+            android:textColor="#9A8F70"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etGuild"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="Guild ID"
+            android:inputType="number"
+            android:maxLength="20"
+            android:background="@drawable/bg_input"
+            android:padding="14dp"
+            android:textColor="#FFF4D6"
+            android:textColorHint="#7A6F4F"
+            android:textSize="20sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnGuildBack"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:text="BACK"
+                android:textColor="#E8D9A8" />
+
+            <Button
+                android:id="@+id/btnGo"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="2"
+                android:background="@drawable/bg_btn_primary"
+                android:stateListAnimator="@null"
+                android:text="START"
+                android:textColor="#050505"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- LIVE CONSOLE -->
+    <LinearLayout
+        android:id="@+id/panelConsole"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#E6050505"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvLive"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:letterSpacing="0.15"
+                android:text="● LIVE"
+                android:textColor="#FFC83D"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnStop"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="2"
+                android:minWidth="0dp"
+                android:text="STOP"
+                android:textColor="#FF5C5C"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnMinus"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minWidth="0dp"
+                android:text="A-"
+                android:textColor="#E8D9A8"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnPlus"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minWidth="0dp"
+                android:text="A+"
+                android:textColor="#E8D9A8"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#66FFC83D" />
+
+        <ScrollView
+            android:id="@+id/scroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fillViewport="true">
+
+            <TextView
+                android:id="@+id/console"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:textColor="#E8D9A8"
+                android:textSize="8.5sp"
+                android:typeface="monospace" />
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/input"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="manual input (if asked)"
+                android:imeOptions="actionSend"
+                android:inputType="textNoSuggestions"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:background="@drawable/bg_input"
+                android:padding="10dp"
+                android:textColor="#FFF4D6"
+                android:textColorHint="#7A6F4F"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnSend"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minWidth="0dp"
+                android:text="SEND"
+                android:textColor="#FFC83D"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
